@@ -38,22 +38,18 @@ Education
 
 Experience
 ======
-* **Apr 2027 - Present: AI Engineer, Full-time, Permanent**
-  * BOSCH, Yokohama, Japan
+* **Apr 2027 - Present: BOSCH, Yokohama, Japan | AI Engineer, Full-time, Permanent**
 * **Jan 2026: Researcher, Internship**
   * Hitachi Research & Development Group, Tokyo, Japan
   * Analyzed ground-penetrating radar (GPR) images for buried object detection
   * Researched methods to mitigate domain shift in detection models
-* **Nov 2022 - Nov 2024: R&D Engineer, Internship**
-  * Corpy & Co., Inc., Tokyo, Japan
+* **Nov 2022 - Nov 2024: Corpy & Co., Inc., Tokyo, Japan | R&D Engineer, Internship**
   * Annotated factory video data for object detection to analyze workflows
   * Researched object detection and human concentration detection methods
-* **Feb 2022 - Oct 2022: AI Engineer, Internship**
-  * Global Walkers, Inc., Tokyo, Japan
+* **Feb 2022 - Oct 2022: Global Walkers, Inc., Tokyo, Japan | AI Engineer, Internship**
   * Analyzed and augmented voice data and improved voice classification models
   * Collected depth camera data and improved human pose estimation models
-* **Sep 2019 - Feb 2022: Data Scientist, Internship**
-  * atta Inc., Tokyo, Japan
+* **Sep 2019 - Feb 2022: atta Inc., Tokyo, Japan | Data Scientist, Internship**
   * Analyzed flight and hotel pricing data and improved price prediction models
   * Developed backend systems and implemented unit tests for the SmartORDER service
     
