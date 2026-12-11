@@ -9,22 +9,6 @@ redirect_from:
 
 {% include base_path %}
 
-<style>
-.archive p,
-.archive li {
-  font-size: 1em;
-  line-height: 1.5;
-  margin-top: 0;
-  margin-bottom: 0.5em;
-}
-
-.archive ul,
-.archive ol {
-  margin-top: 0;
-  margin-bottom: 0.5em;
-}
-</style>
-
 <a href="/files/Nguyen_Quynh_Anh_CV.pdf" class="btn btn--primary" target="_blank" style="text-decoration: none;">
   <i class="fas fa-download"></i> Download CV (PDF)
 </a>
