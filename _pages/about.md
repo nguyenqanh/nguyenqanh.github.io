@@ -7,19 +7,19 @@ redirect_from:
   - /about.html
 ---
 
-Hi, my name is Quynh Anh. I am a PhD student in the Medical Image Analysis Laboratory, Department of Electrical Engineering and Computer Science, at Tokyo University of Agriculture and Technology (TUAT), Tokyo, Japan, since April 2024, under the supervision of Professor Akinobu Shimizu. I received the B.S. degree in Information Networking for Innovation and Design from Toyo University, Japan, in March 2022, and the M.E. degree in Electrical and Electronic Engineering from TUAT, Tokyo, Japan, in March 2024.
+Hi, my name is Quynh Anh. I am a PhD candidate in the Medical Image Analysis Laboratory, Department of Electrical Engineering and Computer Science, at Tokyo University of Agriculture and Technology (TUAT), Tokyo, Japan, since April 2024, under the supervision of [Prof. Akinobu Shimizu](https://web.tuat.ac.jp/~simizlab/). I received the B.S. degree in Information Networking for Innovation and Design from Toyo University under the supervision of [Prof. Shugo Nakamura](https://researchmap.jp/read0046354), Japan, in March 2022, and the M.E. degree in Electrical and Electronic Engineering from TUAT, Tokyo, Japan, in March 2024.
 
 Interests
 ======
 - AI & Data analysis
-- Computer vision (image segmentation, object detection)
+- Computer vision
 - Medical image analysis
 - Topology
 - Mathematical morphology
 
 Skills and tools
 ======
-- Programming: C/C++ (2+ years), Python (7+ years), Java, JavaScript
+- Programming: Python, C/C++, Java
 - Computer vision: OpenCV, NVIDIA CUDA
 - Machine learning/Deep learning: PyTorch, scikit-learn, pandas, seaborn, matplotlib
 - Systems: Linux, Docker
