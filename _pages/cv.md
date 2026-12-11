@@ -25,15 +25,18 @@ Education
 * Department of Electrical Engineering and Computer Science, Graduate School of Engineering, TUAT
 * Supervisor: Prof. Akinobu Shimizu
 * Dissertation: Topology preservation based on component tree for 2D medical image segmentation
-* GPA: 3.67/4.0  
+* GPA: 3.67/4.0
+
 **Sep 2023 - Nov 2023: Research Exchange Student**
 * ESIEE Paris, France
-* Researched on topology in medical image analysis  
+* Researched on topology in medical image analysis
+
 **Apr 2022 - Mar 2024: Master of Engineering in Electrical and Electronic Engineering**
 * Department of Electrical and Electronic Engineering, Graduate School of Engineering, TUAT
 * Supervisor: Prof. Akinobu Shimizu
 * Thesis: Improvement of skeleton segmentation of bone scintigrams using transformers and a component tree loss function
-* GPA: 3.5/4.0  
+* GPA: 3.5/4.0
+
 **Apr 2018 - Mar 2022: Bachelor of Science in Information Networking for Innovation and Design**
 * Faculty of Information Networking for Innovation and Design (INIAD), Toyo University
 * Supervisor: Prof. Shugo Nakamura
@@ -63,12 +66,9 @@ Experience
     
 Skills
 ======
-**Programming**: C/C++ (2+ years), Python (7+ years), Java, JavaScript
-
-**Computer vision**: OpenCV, NVIDIA CUDA
-
-**Machine learning/Deep learning**: PyTorch, scikit-learn, pandas, seaborn, matplotlib
-
+**Programming**: C/C++ (2+ years), Python (7+ years), Java, JavaScript  
+**Computer vision**: OpenCV, NVIDIA CUDA  
+**Machine learning/Deep learning**: PyTorch, scikit-learn, pandas, seaborn, matplotlib  
 **Systems**: Linux, Docker
 
 Publications
@@ -79,26 +79,17 @@ Publications
 
 Honors and awards
 ======
-**2024 - 2027**: Sato Yo International Scholarship (Doctoral degree)
-
-**2022 - 2024**: ITO Foundation for International Education Exchange Scholarship (Master’s degree)
-
-**2018 - 2022**: Toyo Top Global Scholarship A (Full-ride scholarship for Bachelor's degree at Toyo University)
-
-**2022**: Graduated with summa cum laude honors, Toyo University (GPA: 4.18/4.3)
-
-**2019**: 5th Place, マイナビ × SIGNATE Student Cup 2019: 賃貸物件の家賃予測 (in collaboration with atta Inc.)
-
-**2016**: Participated in the Vietnam National Secondary Student Science and Engineering Fair (VSEF) in Computational Biology and Bioinformatics
-
+**2024 - 2027**: Sato Yo International Scholarship (Doctoral degree)  
+**2022 - 2024**: ITO Foundation for International Education Exchange Scholarship (Master’s degree)  
+**2018 - 2022**: Toyo Top Global Scholarship A (Full-ride scholarship for Bachelor's degree at Toyo University)  
+**2022**: Graduated with summa cum laude honors, Toyo University (GPA: 4.18/4.3)  
+**2019**: 5th Place, マイナビ × SIGNATE Student Cup 2019: 賃貸物件の家賃予測 (in collaboration with atta Inc.)  
+**2016**: Participated in the Vietnam National Secondary Student Science and Engineering Fair (VSEF) in Computational Biology and Bioinformatics  
 **2015**: Third Prize, VNU-Level Contest for Excellent Students in Informatics (Competitive Programming)
 
 Service and leadership
 ======
-**2022 - 2023**: Member, Vietnamese Youth and Student Association in Japan (VYSA)
-
-**2020 - 2021**: Team Leader, DigixHealth - A health-supporting web application aimed at SDG 3
-
-**Dec 2021**: Student Volunteer, SIGGRAPH Asia 2021, Tokyo, Japan
-
+**2022 - 2023**: Member, Vietnamese Youth and Student Association in Japan (VYSA)  
+**2020 - 2021**: Team Leader, DigixHealth - A health-supporting web application aimed at SDG 3  
+**Dec 2021**: Student Volunteer, SIGGRAPH Asia 2021, Tokyo, Japan  
 **Aug 2018**: IOI Supporter, International Olympiad in Informatics 2018, Tsukuba, Japan
