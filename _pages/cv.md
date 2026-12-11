@@ -12,6 +12,13 @@ redirect_from:
 <style>
 .archive p {
   margin-bottom: 0.3em;
+  line-height: 1.8;
+}
+
+.archive h1,
+.archive h2 {
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
 }
 </style>
 
