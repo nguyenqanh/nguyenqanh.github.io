@@ -9,9 +9,11 @@ redirect_from:
 
 {% include base_path %}
 
-<a href="/files/Nguyen_Quynh_Anh_CV.pdf" class="btn btn--primary" target="_blank" style="text-decoration: none;">
-  <i class="fas fa-download"></i> Download CV (PDF)
-</a>
+<div style="font-size: 1em;">
+{% for post in site.publications reversed %}
+  {% include archive-single-cv.html %}
+{% endfor %}
+</div>
 
 General Information
 ======
