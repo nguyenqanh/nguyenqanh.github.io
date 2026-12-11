@@ -9,12 +9,6 @@ redirect_from:
 
 {% include base_path %}
 
-<div style="font-size: 1em;">
-{% for post in site.publications reversed %}
-  {% include archive-single-cv.html %}
-{% endfor %}
-</div>
-
 General Information
 ======
 Full name: Nguyen Quynh Anh | グエン クイン アイン  
@@ -68,9 +62,11 @@ Skills
 
 Publications
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+<div style="font-size: 1em;">
+{% for post in site.publications reversed %}
+  {% include archive-single-cv.html %}
+{% endfor %}
+</div>
 
 Honors and awards
 ======
