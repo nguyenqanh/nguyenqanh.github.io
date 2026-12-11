@@ -83,7 +83,7 @@ Data Scientist, Internship
     
 Skills
 ======
-**Programming**: Python, C/C++, Java 
+**Programming**: Python, C/C++, Java  
 **Computer vision**: OpenCV, NVIDIA CUDA  
 **Machine learning/Deep learning**: PyTorch, scikit-learn, pandas, seaborn, matplotlib  
 **Systems**: Linux, Docker
