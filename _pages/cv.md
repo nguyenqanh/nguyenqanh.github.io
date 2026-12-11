@@ -94,17 +94,17 @@ Publications
 
 Honors and awards
 ======
-**2024 - 2027**: Sato Yo International Scholarship (Doctoral degree)  
-**2022 - 2024**: ITO Foundation for International Education Exchange Scholarship (Master’s degree)  
-**2018 - 2022**: Toyo Top Global Scholarship A (Full-ride scholarship for Bachelor's degree at Toyo University)  
-**2022**: Graduated with summa cum laude honors, Toyo University (GPA: 4.18/4.3)  
-**2019**: 5th Place, マイナビ × SIGNATE Student Cup 2019: 賃貸物件の家賃予測 (in collaboration with atta Inc.)  
-**2016**: Participated in the Vietnam National Secondary Student Science and Engineering Fair (VSEF) in Computational Biology and Bioinformatics  
-**2015**: Third Prize, VNU-Level Contest for Excellent Students in Informatics (Competitive Programming)
+**Oct 2024 - Mar 2027**: Sato Yo International Scholarship (Doctoral degree)  
+**Apr 2022 - Mar 2024**: ITO Foundation for International Education Exchange Scholarship (Master’s degree)  
+**Apr 2018 - Mar 2022**: Toyo Top Global Scholarship A (Full-ride scholarship for Bachelor's degree at Toyo University)  
+**Mar 2022**: Graduated with summa cum laude honors, Toyo University (GPA: 4.18/4.3)  
+**Dec 2019**: 5th Place, マイナビ × SIGNATE Student Cup 2019: 賃貸物件の家賃予測 (in collaboration with atta Inc.)  
+**Mar 2016**: Participated in the Vietnam National Secondary Student Science and Engineering Fair (VSEF) in Computational Biology and Bioinformatics  
+**May 2015**: Third Prize, VNU-Level Contest for Excellent Students in Informatics (Competitive Programming)
 
 Service and leadership
 ======
-**2022 - 2023**: Member, Vietnamese Youth and Student Association in Japan (VYSA)  
-**2020 - 2021**: Team Leader, DigixHealth - A health-supporting web application aimed at SDG 3  
+**Apr 2022 - Mar 2023**: Member, Vietnamese Youth and Student Association in Japan (VYSA)  
+**Apr 2020 - Mar 2021**: Team Leader, DigixHealth - A health-supporting web application aimed at SDG 3  
 **Dec 2021**: Student Volunteer, SIGGRAPH Asia 2021, Tokyo, Japan  
 **Aug 2018**: IOI Supporter, International Olympiad in Informatics 2018, Tsukuba, Japan
