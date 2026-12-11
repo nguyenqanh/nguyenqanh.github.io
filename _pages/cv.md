@@ -20,6 +20,8 @@ Education
 * **Apr 2024 - Mar 2027: Ph.D. in Electrical Engineering and Computer Science**
   * Department of Electrical Engineering and Computer Science, Graduate School of Engineering, TUAT
   * Supervisor: Prof. Akinobu Shimizu
+  * Dissertation: Topology preservation based on component tree for 2D medical image segmentation
+  * GPA: 3.67/4.0
 * **Sep 2023 - Nov 2023: Research Exchange Student**
   * ESIEE Paris, France
   * Researched on topology in medical image analysis
@@ -27,13 +29,17 @@ Education
   * Department of Electrical and Electronic Engineering, Graduate School of Engineering, TUAT
   * Supervisor: Prof. Akinobu Shimizu
   * Thesis: Improvement of skeleton segmentation of bone scintigrams using transformers and a component tree loss function
+  * GPA: 3.5/4.0
 * **Apr 2018 - Mar 2022: Bachelor of Science in Information Networking for Innovation and Design**
   * Faculty of Information Networking for Innovation and Design (INIAD), Toyo University
   * Supervisor: Prof. Shugo Nakamura
   * Thesis: Comparison of vision transformer-based methods for intracranial hemorrhage detection in CT images
+  * GPA: 4.18/4.3
 
 Experience
 ======
+* **Apr 2027 - Present: AI Engineer, Full-time, Permanent**
+  * BOSCH, Yokohama, Japan
 * **Jan 2026: Researcher, Internship**
   * Hitachi Research & Development Group, Tokyo, Japan
   * Analyzed ground-penetrating radar (GPR) images for buried object detection
@@ -68,7 +74,7 @@ Honors and awards
 ======
 * 2024 - 2027: Sato Yo International Scholarship (Doctoral degree)
 * 2022 - 2024: ITO Foundation for International Education Exchange Scholarship (Master’s degree)
-* 2018 - 2022: Toyo Top Global Scholarship A (full scholarship for Bachelor's degree at Toyo University)
+* 2018 - 2022: Toyo Top Global Scholarship A (Full-ride scholarship for Bachelor's degree at Toyo University)
 * 2022: Graduated with summa cum laude honors, Toyo University (GPA: 4.18/4.3)
 * 2019: 5th Place, マイナビ × SIGNATE Student Cup 2019: 賃貸物件の家賃予測 (in collaboration with atta Inc.)
 * 2016: Participated in the Vietnam National Secondary Student Science and Engineering Fair (VSEF) in Computational Biology and Bioinformatics
