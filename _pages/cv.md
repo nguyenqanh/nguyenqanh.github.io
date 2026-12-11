@@ -9,6 +9,10 @@ redirect_from:
 
 {% include base_path %}
 
+<a href="/files/CV.pdf" class="btn btn--primary" download>
+  <i class="fas fa-download"></i> Download CV (PDF)
+</a>
+
 General Information
 ======
 Full name: Nguyen Quynh Anh | グエン クイン アイン  
