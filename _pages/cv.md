@@ -25,18 +25,15 @@ Education
 * Department of Electrical Engineering and Computer Science, Graduate School of Engineering, TUAT
 * Supervisor: Prof. Akinobu Shimizu
 * Dissertation: Topology preservation based on component tree for 2D medical image segmentation
-* GPA: 3.67/4.0
-  
+* GPA: 3.67/4.0  
 **Sep 2023 - Nov 2023: Research Exchange Student**
 * ESIEE Paris, France
-* Researched on topology in medical image analysis
-  
+* Researched on topology in medical image analysis  
 **Apr 2022 - Mar 2024: Master of Engineering in Electrical and Electronic Engineering**
 * Department of Electrical and Electronic Engineering, Graduate School of Engineering, TUAT
 * Supervisor: Prof. Akinobu Shimizu
 * Thesis: Improvement of skeleton segmentation of bone scintigrams using transformers and a component tree loss function
-* GPA: 3.5/4.0
-  
+* GPA: 3.5/4.0  
 **Apr 2018 - Mar 2022: Bachelor of Science in Information Networking for Innovation and Design**
 * Faculty of Information Networking for Innovation and Design (INIAD), Toyo University
 * Supervisor: Prof. Shugo Nakamura
