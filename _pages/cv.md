@@ -10,26 +10,17 @@ redirect_from:
 {% include base_path %}
 
 <style>
-.page__content {
-  line-height: 1.4;
-}
-
-.page__content p {
+.archive p,
+.archive li {
+  font-size: 1em;
+  line-height: 1.5;
+  margin-top: 0;
   margin-bottom: 0.5em;
 }
 
-.page__content ul {
-  margin-top: 0.3em;
-  margin-bottom: 0.5em;
-}
-
-.page__content li {
-  margin-bottom: 0.2em;
-}
-
-.page__content h1,
-.page__content h2 {
-  margin-top: 1em;
+.archive ul,
+.archive ol {
+  margin-top: 0;
   margin-bottom: 0.5em;
 }
 </style>
