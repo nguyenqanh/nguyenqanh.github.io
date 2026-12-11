@@ -34,23 +34,23 @@ Languages: Vietnamese, English, Japanese
 
 Education
 ======
-**Apr 2024 - Mar 2027: Ph.D. in Electrical Engineering and Computer Science**
+**2024.04 - 2027.03: Ph.D. in Electrical Engineering and Computer Science**
 * Department of Electrical Engineering and Computer Science, Graduate School of Engineering, TUAT
 * Supervisor: Prof. Akinobu Shimizu
 * Dissertation: Topology preservation based on component tree for 2D medical image segmentation
 * GPA: 3.67/4.0
 
-**Sep 2023 - Nov 2023: Research Exchange Student**
+**2023.09 - 2023.11: Research Exchange Student**
 * ESIEE Paris, France
 * Researched on topology in medical image analysis
 
-**Apr 2022 - Mar 2024: Master of Engineering in Electrical and Electronic Engineering**
+**2022.04 - 2024.03: Master of Engineering in Electrical and Electronic Engineering**
 * Department of Electrical and Electronic Engineering, Graduate School of Engineering, TUAT
 * Supervisor: Prof. Akinobu Shimizu
 * Thesis: Improvement of skeleton segmentation of bone scintigrams using transformers and a component tree loss function
 * GPA: 3.5/4.0
 
-**Apr 2018 - Mar 2022: Bachelor of Science in Information Networking for Innovation and Design**
+**2018.04 - 2022.03: Bachelor of Science in Information Networking for Innovation and Design**
 * Faculty of Information Networking for Innovation and Design (INIAD), Toyo University
 * Supervisor: Prof. Shugo Nakamura
 * Thesis: Comparison of vision transformer-based methods for intracranial hemorrhage detection in CT images
@@ -58,22 +58,26 @@ Education
 
 Experience
 ======
-**Apr 2027 - Present: BOSCH, Yokohama, Japan \| AI Engineer, Full-time, Permanent**
+**2027.04 - Present: BOSCH, Yokohama, Japan**  
+AI Engineer, Full-time, Permanent
 
-**Jan 2026: Researcher, Internship**
-* Hitachi Research & Development Group, Tokyo, Japan
+**2026.01: Hitachi Research & Development Group, Tokyo, Japan**  
+Researcher, Internship  
 * Analyzed ground-penetrating radar (GPR) images for buried object detection
 * Researched methods to mitigate domain shift in detection models
   
-**Nov 2022 - Nov 2024: Corpy & Co., Inc., Tokyo, Japan \| R&D Engineer, Internship**
+**2022.11 - 2024.11: Corpy & Co., Inc., Tokyo, Japan**  
+R&D Engineer, Internship  
 * Annotated factory video data for object detection to analyze workflows
 * Researched object detection and human concentration detection methods
   
-**Feb 2022 - Oct 2022: Global Walkers, Inc., Tokyo, Japan \| AI Engineer, Internship**
+**2022.02 - 2022.10: Global Walkers, Inc., Tokyo, Japan**  
+AI Engineer, Internship  
 * Analyzed and augmented voice data and improved voice classification models
 * Collected depth camera data and improved human pose estimation models
   
-**Sep 2019 - Feb 2022: atta Inc., Tokyo, Japan \| Data Scientist, Internship**
+**2019.09 - 2022.02: atta Inc., Tokyo, Japan**  
+Data Scientist, Internship  
 * Analyzed flight and hotel pricing data and improved price prediction models
 * Developed backend systems and implemented unit tests for the SmartORDER service
     
@@ -94,17 +98,17 @@ Publications
 
 Honors and awards
 ======
-**Oct 2024 - Mar 2027**: Sato Yo International Scholarship (Doctoral degree)  
-**Apr 2022 - Mar 2024**: ITO Foundation for International Education Exchange Scholarship (Master’s degree)  
-**Apr 2018 - Mar 2022**: Toyo Top Global Scholarship A (Full-ride scholarship for Bachelor's degree at Toyo University)  
-**Mar 2022**: Graduated with summa cum laude honors, Toyo University (GPA: 4.18/4.3)  
-**Dec 2019**: 5th Place, マイナビ × SIGNATE Student Cup 2019: 賃貸物件の家賃予測 (in collaboration with atta Inc.)  
-**Mar 2016**: Participated in the Vietnam National Secondary Student Science and Engineering Fair (VSEF) in Computational Biology and Bioinformatics  
-**May 2015**: Third Prize, VNU-Level Contest for Excellent Students in Informatics (Competitive Programming)
+**2024.10 - 2027.03**: Sato Yo International Scholarship (Doctoral degree)  
+**2022.04 - 2024.03**: ITO Foundation for International Education Exchange Scholarship (Master’s degree)  
+**2018.04 - 2022.03**: Toyo Top Global Scholarship A (Full-ride scholarship for Bachelor's degree at Toyo University)  
+**2022.03**: Graduated with summa cum laude honors, Toyo University (GPA: 4.18/4.3)  
+**2019.12**: 5th Place, マイナビ × SIGNATE Student Cup 2019: 賃貸物件の家賃予測 (in collaboration with atta Inc.)  
+**2016.03**: Participated in the Vietnam National Secondary Student Science and Engineering Fair (VSEF) in Computational Biology and Bioinformatics  
+**2015.05**: Third Prize, VNU-Level Contest for Excellent Students in Informatics (Competitive Programming)
 
 Service and leadership
 ======
-**Apr 2022 - Mar 2023**: Member, Vietnamese Youth and Student Association in Japan (VYSA)  
-**Apr 2020 - Mar 2021**: Team Leader, DigixHealth - A health-supporting web application aimed at SDG 3  
-**Dec 2021**: Student Volunteer, SIGGRAPH Asia 2021, Tokyo, Japan  
-**Aug 2018**: IOI Supporter, International Olympiad in Informatics 2018, Tsukuba, Japan
+**2022.04 - 2023.03**: Member, Vietnamese Youth and Student Association in Japan (VYSA)  
+**2020.04 - 2021.03**: Team Leader, DigixHealth - A health-supporting web application aimed at SDG 3  
+**2021.12**: Student Volunteer, SIGGRAPH Asia 2021, Tokyo, Japan  
+**2018.08**: IOI Supporter, International Olympiad in Informatics 2018, Tsukuba, Japan
