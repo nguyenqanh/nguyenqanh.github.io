@@ -66,7 +66,7 @@ Skills
 
 Publications
 ======
-<ul style="font-size: 1em; padding-left: 1.5em;">
+<ul style="font-size: 1em;">
 {% for post in site.publications reversed %}
   {% include archive-single-cv.html %}
 {% endfor %}
