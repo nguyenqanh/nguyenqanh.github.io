@@ -9,6 +9,12 @@ redirect_from:
 
 {% include base_path %}
 
+<style>
+.archive p {
+  margin-bottom: 0.3em;
+}
+</style>
+
 <a href="/files/Nguyen_Quynh_Anh_CV.pdf" class="btn btn--primary" target="_blank" style="text-decoration: none;">
   <i class="fas fa-download"></i> Download CV (PDF)
 </a>
