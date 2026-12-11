@@ -65,6 +65,9 @@ AI Engineer, Full-time, Permanent
 Researcher, Internship  
 * Analyzed ground-penetrating radar (GPR) images for buried object detection
 * Researched methods to mitigate domain shift in detection models
+
+**2024.09 - 2026.11: Tokyo University of Agriculture and Technology, Tokyo, Japan**  
+Research Assistant  
   
 **2022.11 - 2024.11: Corpy & Co., Inc., Tokyo, Japan**  
 R&D Engineer, Internship  
