@@ -46,6 +46,7 @@ Education
 Experience
 ======
 **Apr 2027 - Present: BOSCH, Yokohama, Japan \| AI Engineer, Full-time, Permanent**
+
 **Jan 2026: Researcher, Internship**
 * Hitachi Research & Development Group, Tokyo, Japan
 * Analyzed ground-penetrating radar (GPR) images for buried object detection
@@ -100,5 +101,7 @@ Service and leadership
 **2022 - 2023**: Member, Vietnamese Youth and Student Association in Japan (VYSA)
 
 **2020 - 2021**: Team Leader, DigixHealth - A health-supporting web application aimed at SDG 3
+
 **Dec 2021**: Student Volunteer, SIGGRAPH Asia 2021, Tokyo, Japan
+
 **Aug 2018**: IOI Supporter, International Olympiad in Informatics 2018, Tsukuba, Japan
