@@ -34,7 +34,7 @@ Languages: Vietnamese, English, Japanese
 
 Education
 ======
-**2024.04 - 2027.03: Ph.D. in Electrical Engineering and Computer Science**
+**2024.04 - 2027.03: Doctor of Philosophy**
 * Department of Electrical Engineering and Computer Science, Graduate School of Engineering, TUAT
 * Supervisor: Prof. Akinobu Shimizu
 * Dissertation: Topology preservation based on component tree for 2D medical image segmentation
@@ -44,13 +44,13 @@ Education
 * ESIEE Paris, France
 * Researched on topology in medical image analysis
 
-**2022.04 - 2024.03: Master of Engineering in Electrical and Electronic Engineering**
+**2022.04 - 2024.03: Master of Engineering**
 * Department of Electrical and Electronic Engineering, Graduate School of Engineering, TUAT
 * Supervisor: Prof. Akinobu Shimizu
 * Thesis: Improvement of skeleton segmentation of bone scintigrams using transformers and a component tree loss function
 * GPA: 3.5/4.0
 
-**2018.04 - 2022.03: Bachelor of Science in Information Networking for Innovation and Design**
+**2018.04 - 2022.03: Bachelor of Information Networking for Innovation and Design**
 * Faculty of Information Networking for Innovation and Design (INIAD), Toyo University
 * Supervisor: Prof. Shugo Nakamura
 * Thesis: Comparison of vision transformer-based methods for intracranial hemorrhage detection in CT images
