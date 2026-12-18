@@ -23,7 +23,10 @@ redirect_from:
 </style>
 
 <a href="/files/Nguyen_Quynh_Anh_CV.pdf" class="btn btn--primary" target="_blank" style="text-decoration: none;">
-  <i class="fas fa-download"></i> Download CV (PDF)
+  <i class="fas fa-download"></i> Download English CV (PDF)
+</a>  
+<a href="/files/履歴書.pdf" class="btn btn--primary" target="_blank" style="text-decoration: none;">
+  <i class="fas fa-download"></i> Download Japanese CV (PDF)
 </a>
 
 General Information
