@@ -18,7 +18,8 @@ author_profile: true
 }
 </style>
 
-<a href="{{ '/files/Nguyen_Quynh_Anh_CV.pdf' | relative_url }}" class="btn btn--primary" style="text-decoration: none;"><i class="fas fa-download" aria-hidden="true"></i> CVをダウンロード（PDF）</a>
+<a href="{{ '/files/Nguyen_Quynh_Anh_CV.pdf' | relative_url }}" class="btn btn--primary" style="text-decoration: none;"><i class="fas fa-download" aria-hidden="true"></i> CVをダウンロード（PDF）（英語版）</a>  
+<a href="{{ '/files/履歴書.pdf' | relative_url }}" class="btn btn--primary" style="text-decoration: none;"><i class="fas fa-download" aria-hidden="true"></i> CVをダウンロード（PDF）（日本語版）</a>
 
 基本情報
 ======
