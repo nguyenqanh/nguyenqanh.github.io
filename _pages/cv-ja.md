@@ -5,6 +5,18 @@ permalink: /ja/cv/
 lang: ja
 author_profile: true
 ---
+<style>
+.archive p {
+  margin-bottom: 0.3em;
+  line-height: 1.8;
+}
+
+.archive h1,
+.archive h2 {
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+}
+</style>
 
 <a href="{{ '/files/Nguyen_Quynh_Anh_CV.pdf' | relative_url }}" class="btn btn--primary" style="text-decoration: none;"><i class="fas fa-download" aria-hidden="true"></i> CVをダウンロード（PDF）</a>
 
