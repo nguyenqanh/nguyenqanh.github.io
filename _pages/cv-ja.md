@@ -18,8 +18,8 @@ author_profile: true
 }
 </style>
 
-<a href="{{ '/files/Nguyen_Quynh_Anh_CV.pdf' | relative_url }}" class="btn btn--primary" style="text-decoration: none; width: 300px; max-width: 100%; text-align: left;"><i class="fas fa-download" aria-hidden="true"></i> CVをダウンロード（PDF）（英語版）</a>  
-<a href="{{ '/files/履歴書.pdf' | relative_url }}" class="btn btn--primary" style="text-decoration: none; width: 300px; max-width: 100%; text-align: left;"><i class="fas fa-download" aria-hidden="true"></i> CVをダウンロード（PDF）（日本語版）</a>
+<a href="{{ '/files/Nguyen_Quynh_Anh_CV.pdf' | relative_url }}" class="btn btn--primary" style="text-decoration: none; width: 260px; max-width: 100%; text-align: left;"><i class="fas fa-download" aria-hidden="true"></i> CVをダウンロード（PDF）（英語版）</a>  
+<a href="{{ '/files/履歴書.pdf' | relative_url }}" class="btn btn--primary" style="text-decoration: none; width: 260px; max-width: 100%; text-align: left;"><i class="fas fa-download" aria-hidden="true"></i> CVをダウンロード（PDF）（日本語版）</a>
 
 基本情報
 ======
@@ -56,7 +56,7 @@ author_profile: true
 AIエンジニア（正社員）  
 
 **2026年1月｜日立製作所 研究開発グループ（東京）**  
-研究職（インターン）  
+研究員（インターン）  
 * 地中埋設物の検出に向けた地中レーダー（GPR）画像の解析
 * 物体検出モデルにおけるドメインシフトの影響を軽減する手法の研究
 
