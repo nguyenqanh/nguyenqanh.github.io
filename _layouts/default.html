@@ -8,6 +8,10 @@ layout: compress
 <html lang="{{ page.lang | default: site.locale | slice: 0,2 }}" class="no-js"{% if site.site_theme == "dark" %} data-theme="dark"{% endif %}>
   <head>
     {% include head.html %}
+    <script src="{{ '/assets/js/language.js' | relative_url }}" data-root="{{ '/' | relative_url }}" data-page="{{ page.url | escape }}"></script>
+    {% unless page.lang == 'ja' or page.collection == 'publications' or page.url == '/' or page.url == '/publications/' or page.url == '/cv/' %}
+      <script defer src="{{ '/assets/js/language-examples.js' | relative_url }}"></script>
+    {% endunless %}
     {% include head/custom.html %}
   </head>
 
