@@ -1,0 +1,6 @@
+{% if page.lang == 'ja' %}
+  {% capture entry %}{% include archive-single.html %}{% endcapture %}
+  {{ entry | replace: '>Published in <', '>掲載先：<' | replace: '>Recommended citation: ', '>引用形式：' | replace: '>Download Paper<', '>論文をダウンロード<' | replace: '>Download Slides<', '>スライドをダウンロード<' | replace: '>Download Bibtex<', '>BibTeXをダウンロード<' | replace: '> Read more<', '>続きを読む<' }}
+{% else %}
+  {% include archive-single.html %}
+{% endif %}

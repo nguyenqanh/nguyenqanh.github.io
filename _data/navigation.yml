@@ -9,6 +9,7 @@
 
 main:
   - title: "Publications"
+    title_ja: "研究業績"
     url: /publications/
 
   # - title: "Talks"
@@ -24,6 +25,7 @@ main:
   #   url: /year-archive/
     
   - title: "CV"
+    title_ja: "経歴"
     url: /cv/
     
   # - title: "CV"
