@@ -108,14 +108,14 @@ Scholarships
 **2022.04 - 2024.03**: ITO Foundation for International Education Exchange Scholarship (Master’s program)  
 **2018.04 - 2022.03**: Toyo Top Global Scholarship A (Full-ride scholarship for the Bachelor’s program at Toyo University)  
 
-Honors, Awards and Competitions
+Honors and Awards
 ======
 **2022.03**: Graduated summa cum laude from Toyo University (GPA: 4.18/4.3)  
 **2019.12**: 5th Place, マイナビ × SIGNATE Student Cup 2019: 賃貸物件の家賃予測 (in collaboration with atta Inc.)  
 **2016.03**: Participant, Vietnam National Secondary Student Science and Engineering Fair (VSEF), Computational Biology and Bioinformatics  
 **2015.05**: Third Prize, VNU-Level Contest for Excellent Students in Informatics (Competitive Programming)  
 
-Service and leadership
+Extracurricular Activities
 ======
 **2022.04 - 2023.03**: Member, Vietnamese Youth and Student Association in Japan (VYSA)  
 **2020.04 - 2021.03**: Team Leader, DigixHealth - A health-supporting web application aimed at SDG 3  
