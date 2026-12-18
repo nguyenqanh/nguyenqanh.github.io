@@ -1,0 +1,25 @@
+{% include base_path %}
+
+<!-- New style rendering if publication categories are defined -->
+{% if site.publication_category %}
+  {% for category in site.publication_category  %}
+    {% assign title_shown = false %}
+    {% for post in site.publications reversed %}
+      {% if post.category != category[0] %}
+        {% continue %}
+      {% endif %}
+      {% unless title_shown %}
+        <h2>{% if page.lang == 'ja' %}{{ category[1].title | replace: 'Books', '著書' | replace: 'Journal Articles', '学術誌論文' | replace: 'Conference Papers', '会議論文' }}{% else %}{{ category[1].title }}{% endif %}</h2><hr />
+        {% assign title_shown = true %}
+      {% endunless %}
+      {% include publication-entry.html %}
+    {% endfor %}
+  {% endfor %}
+{% else %}
+  {% for post in site.publications reversed %}
+    {% include publication-entry.html %}
+  {% endfor %}
+{% endif %}
+
+
+
