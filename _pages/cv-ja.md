@@ -6,17 +6,17 @@ lang: ja
 author_profile: true
 ---
 
-<a href="{{ '/files/Nguyen_Quynh_Anh_CV.pdf' | relative_url }}" class="btn btn--primary"><i class="fas fa-download" aria-hidden="true"></i> CVをダウンロード（PDF）</a>
+<a href="{{ '/files/Nguyen_Quynh_Anh_CV.pdf' | relative_url }}" class="btn btn--primary" style="text-decoration: none;"><i class="fas fa-download" aria-hidden="true"></i> CVをダウンロード（PDF）</a>
 
 ## 基本情報
 
-氏名：Nguyen Quynh Anh（グエン クイン アイン）  
+氏名：グエン クイン アイン  
 生年月日：1999年4月18日  
 使用言語：ベトナム語、英語、日本語
 
 ## 学歴
 
-**2024年4月～2027年3月（修了予定）｜東京農工大学大学院 博士後期課程**
+**2024年4月～2027年3月｜東京農工大学大学院 博士後期課程**
 
 - 工学府 電子情報工学専攻
 - 指導教員：清水昭伸教授
@@ -43,7 +43,7 @@ author_profile: true
 
 ## 職歴
 
-**2027年4月入社予定｜BOSCH（横浜）**  
+**2027年4月～｜BOSCH（横浜）**  
 AIエンジニア（正社員）
 
 **2026年1月｜日立製作所 研究開発グループ（東京）**  
