@@ -68,7 +68,7 @@
       "PhD Candidate": "博士後期課程",
       "Tokyo, Japan": "東京都",
       "TUAT": "東京農工大学",
-      "Follow": "リンク",
+      "Follow": "フォロー",
       "Follow:": "フォロー：",
       "Email": "メール",
       "Feed": "フィード",
