@@ -5,8 +5,8 @@
 {% endif %}
 <div class="masthead">
   <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
+    <div class="masthead__menu" style="display: flex; align-items: center;">
+      <nav id="site-nav" class="greedy-nav" style="flex: 1 1 auto; min-width: 0;">
         <button><span class="navicon"></span></button>
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == '/' or page.url == '/index.html' or page.url == '/ja/' %}selected{% endif %}">
@@ -23,18 +23,17 @@
               <a href="{{ domain }}{{ link.url }}">{% if page.lang == 'ja' %}{{ link.title_ja | default: link.title }}{% else %}{{ link.title }}{% endif %}</a>
             </li>
           {% endfor %}
-          <li class="masthead__menu-item persist">
-            <select id="site-language" aria-label="Language / 言語" style="font: inherit; color: inherit; background: transparent; color-scheme: light dark; border: 0; width: auto; margin: 0; cursor: pointer;">
-              <option lang="en" value="en">English</option>
-              <option lang="ja" value="ja"{% if page.lang == 'ja' %} selected{% endif %}>日本語</option>
-            </select>
-          </li>
           <li id="theme-toggle" class="masthead__menu-item persist tail">
             <a role="button" aria-labelledby="theme-icon"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="toggle theme"></i></a>
           </li>
         </ul>
         <ul class="hidden-links hidden"></ul>
       </nav>
+      <select id="site-language" aria-label="Language / 言語" autocomplete="off" style="flex: none; font: inherit; color: var(--global-text-color); background: transparent; color-scheme: light dark; border: 0; width: auto; margin: 0; cursor: pointer;">
+        <option lang="en" value="en">English</option>
+        <option lang="ja" value="ja"{% if page.lang == 'ja' %} selected{% endif %}>日本語</option>
+      </select>
+      <script>document.getElementById('site-language').value = document.documentElement.lang;</script>
     </div>
   </div>
 </div>

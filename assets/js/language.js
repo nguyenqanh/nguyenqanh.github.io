@@ -30,11 +30,23 @@
   }
   remember(lang);
   document.documentElement.lang = lang;
-  document.addEventListener('DOMContentLoaded', () => {
+  // Listen before the deferred theme bundle has finished loading.
+  document.addEventListener('change', event => {
+    if (event.target.id === 'site-language') navigate(event.target.value);
+  });
+  window.addEventListener('pageshow', event => {
+    if (event.persisted) {
+      let preferred;
+      try { preferred = localStorage.getItem(key); } catch {}
+      if (preferred && preferred !== lang && ['en', 'ja'].includes(preferred)) {
+        navigate(preferred);
+        return;
+      }
+    }
     const menu = document.getElementById('site-language');
-    if (!menu) return;
-    menu.value = lang;
-    menu.addEventListener('change', () => navigate(menu.value));
+    if (menu) menu.value = lang;
+  });
+  document.addEventListener('DOMContentLoaded', () => {
     if (lang !== 'ja') return;
     for (const link of document.querySelectorAll('a[href]')) {
       let target;
