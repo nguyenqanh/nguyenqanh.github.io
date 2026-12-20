@@ -41,3 +41,13 @@
     "vendor/font-awesome/solid",
     "vendor/font-awesome/brands"
 ;
+
+#site-language,
+#site-language option {
+  color: var(--global-text-color);
+  background-color: var(--global-bg-color);
+}
+
+html[data-theme="dark"] #site-language {
+  color-scheme: dark;
+}
