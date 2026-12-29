@@ -115,7 +115,7 @@ Honors and Awards
 **2016.03**: Participant, Vietnam National Secondary Student Science and Engineering Fair (VSEF), Computational Biology and Bioinformatics  
 **2015.05**: Third Prize, VNU-Level Contest for Excellent Students in Informatics (Competitive Programming)  
 
-Extracurricular Activities
+Service and Activities
 ======
 **2022.04 - 2023.03**: Member, Vietnamese Youth and Student Association in Japan (VYSA)  
 **2020.04 - 2021.03**: Team Leader, DigixHealth - A health-supporting web application aimed at SDG 3  
